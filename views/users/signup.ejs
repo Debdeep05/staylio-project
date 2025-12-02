@@ -1,0 +1,29 @@
+<% layout("/layouts/boilerplate") %>
+
+<div class="signup-wrapper mt-4">
+    <h1 class="signup-title">Sign Up</h1>
+
+    <div class="signup-card">
+        <form action="/signup" method="POST" class="needs-validation" novalidate>
+            
+            <div class="mb-3 signup-field">
+                <label for="username" class="form-label signup-label">Username</label>
+                <input name="username" id="username" type="text" class="form-control signup-input" required />
+                <div class="valid-feedback">Looks good!</div>
+            </div>
+
+            <div class="mb-3 signup-field">
+                <label for="email" class="form-label signup-label">Email</label>
+                <input name="email" id="email" type="email" class="form-control signup-input" required />
+            </div>
+
+            <div class="mb-3 signup-field">
+                <label for="password" class="form-label signup-label">Password</label>
+                <input name="password" id="password" type="password" class="form-control signup-input" required />
+            </div>
+
+            <button class="btn btn-success signup-btn">Signup</button>
+
+        </form>
+    </div>
+</div>

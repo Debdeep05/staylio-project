@@ -1,0 +1,56 @@
+<% layout("/layouts/boilerplate") %>
+
+
+<div class="edit-listing-wrapper">
+  <div class="row mt-3">
+    <div class="col-10 offset-1 col-md-6 offset-md-3 edit-listing-card">
+      <h3 class="edit-listing-title">Edit this listing</h3>
+      <form method="POST"
+        action="/listings/<%= listing._id %>?_method=PUT"
+        novalidate
+        class="edit-listing-form needs-validation"
+        enctype="multipart/form-data">
+
+        <div class="edit-field mb-3">
+          <label class="edit-label">Enter Title</label>
+          <input name="listing[title]" value="<%= listing.title %>" type="text" class="form-control edit-input" required />
+        </div>
+
+        <div class="edit-field mb-3">
+          <label class="edit-label">Description</label>
+          <textarea name="listing[description]" class="form-control edit-textarea" required><%= listing.description %></textarea>
+        </div>
+
+        <div class="edit-original-img mb-3 text-center">
+          <label class="edit-label">Original Image</label><br>
+          <img src="<%= originalImageUrl %>" class="edit-image-preview img-fluid shadow">
+        </div>
+
+        <div class="edit-field mb-3">
+          <label class="edit-label">Upload New Image</label>
+          <input name="listing[image]" type="file" class="form-control edit-input-file" />
+        </div>
+
+        <div class="row">
+          <div class="edit-field mb-3 col-md-4">
+            <label class="edit-label">Price</label>
+            <input name="listing[price]" value="<%= listing.price %>" type="number" class="form-control edit-input" required />
+          </div>
+
+          <div class="edit-field mb-3 col-md-8">
+            <label class="edit-label">Country</label>
+            <input name="listing[country]" value="<%= listing.country %>" type="text" class="form-control edit-input" required />
+          </div>
+        </div>
+
+        <div class="edit-field mb-3">
+          <label class="edit-label">Location</label>
+          <input name="listing[location]" value="<%= listing.location %>" type="text" class="form-control edit-input" required />
+        </div>
+
+        <button class="btn btn-dark edit-save-btn mt-3">Save</button>
+      </form>
+
+    </div>
+  </div>
+</div>

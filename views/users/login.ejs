@@ -1,0 +1,23 @@
+<% layout("/layouts/boilerplate") %>
+
+<div class="login-wrapper mt-4">
+    <h1 class="login-title">Login</h1>
+
+    <div class="login-card">
+        <form action="/login" method="POST" class="needs-validation" novalidate>
+
+            <div class="mb-3 login-field">
+                <label for="username" class="form-label login-label">Enter your username</label>
+                <input name="username" id="username" type="text" class="form-control login-input" required />
+            </div>
+
+            <div class="mb-3 login-field">
+                <label for="password" class="form-label login-label">Enter your password</label>
+                <input name="password" id="password" type="password" class="form-control login-input" required />
+            </div>
+
+            <button class="btn btn-success login-btn">Login</button>
+
+        </form>
+    </div>
+</div>
