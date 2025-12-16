@@ -95,10 +95,10 @@ nodemon app.js
 🤝 Contributing
 Contributions are welcome!
 
-Fork the repository
-Create a new branch
-Commit your changes
-Open a Pull Request.
+1. Fork the repository
+2. Create a new branch
+3. Commit your changes
+4. Open a Pull Request.
 
 
 ## THANKYOU
